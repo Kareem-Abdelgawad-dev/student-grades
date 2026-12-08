@@ -45,10 +45,18 @@ Average: 81.0
 Highest: 97.0
 Lowest: 60.0
 ```
+## Error handling example
 
+```
+student name (or done): kareem
+grade: abc
+Please enter a number
+```
 ## Concepts used
 
 - Dictionaries
 - `while` loops
 - `if / elif / else`
 - `sum()`, `max()`, `min()`, `round()`
+- `try / except` for error handling
+- `continue` to skip invalid input
