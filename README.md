@@ -8,6 +8,7 @@ A simple Python console program that stores student grades, assigns a letter gra
 - Type `done` to finish and print the report
 - Automatic letter grade for each student (A, B, C, or F)
 - Calculates the average, highest, and lowest grades
+Handles invaled grade input and empty student list
 
 ## Grading scale
 
